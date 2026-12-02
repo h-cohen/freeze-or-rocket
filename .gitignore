@@ -159,9 +159,6 @@ ENV/
 env.bak/
 venv.bak/
 
-# Conda environments
-conda-meta/
-
 # Spyder project settings
 .spyderproject
 .spyproject
@@ -221,3 +218,21 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# project
+.venv*/
+data/*
+!data/eligible.csv
+!data/exposure.csv
+results/**/*.npy
+results/**/*.npz
+paper/*.aux
+paper/*.log
+paper/*.bbl
+paper/*.blg
+paper/*.out
+notes/*.aux
+notes/*.log
+notes/*.out
+!data/ucr_DataSummary.csv
